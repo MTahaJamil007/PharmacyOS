@@ -12,6 +12,8 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "PharmacyOS_Phase_2_Test_and_Feature_Audit.docx"
 
